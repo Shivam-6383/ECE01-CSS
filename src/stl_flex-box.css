@@ -1,5 +1,5 @@
 .cont {
-    height: 500px;
+    height: 500px; /*without any height and width to tha div  you cant add any border properties*/
     width: 500px;
     background-color: rgba(224, 224, 26, 0.105);
     border: 3px solid black;
